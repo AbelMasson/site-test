@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0156c7d50284f1fef33adba4b06996f7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e963313bdd7cf1444603f8b3476672fa.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "Pas de résultats",
@@ -65,20 +65,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-list-publications .list');
+    const listingTargetEl = window.document.querySelector('#listing-list-news .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors','listing-year','listing-venue','listing-venue_fr','listing-summary','listing-doi','listing-note','listing-note_fr','listing-fulltext','listing-code','listing-title_fr','listing-link','listing-link_text','listing-link_text_fr',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-when','listing-when_fr','listing-until','listing-title','listing-title_fr','listing-text','listing-text_fr','listing-lines','listing-lines_fr','listing-logo','listing-links','listing-photos','listing-paper','listing-venue','listing-drawing',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-authors","listing-year","listing-venue","listing-venue_fr","listing-summary","listing-doi","listing-note","listing-note_fr","listing-fulltext","listing-code","listing-title_fr","listing-link","listing-link_text","listing-link_text_fr"],
+      searchColumns: ["listing-when","listing-when_fr","listing-until","listing-title","listing-title_fr","listing-text","listing-text_fr","listing-lines","listing-lines_fr","listing-logo","listing-links","listing-photos","listing-paper","listing-venue","listing-drawing"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-list-publications'] = new List('listing-list-publications', options);
+    window['quarto-listings']['listing-list-news'] = new List('listing-list-news', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -87,20 +87,20 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-list-talks .list');
+    const listingTargetEl = window.document.querySelector('#listing-list-outputs .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors','listing-event','listing-event_fr','listing-place','listing-place_fr','listing-when','listing-when_fr','listing-day','listing-message','listing-message_fr','listing-status','listing-status_fr','listing-session','listing-session_fr','listing-link','listing-link_text','listing-french','listing-international',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-authors','listing-kind','listing-year','listing-venue','listing-summary','listing-doi','listing-note','listing-note_fr','listing-fulltext','listing-code','listing-title_fr','listing-venue_fr','listing-link','listing-link_text','listing-link_text_fr','listing-event','listing-event_fr','listing-place','listing-place_fr','listing-when','listing-when_fr','listing-day','listing-selected','listing-french','listing-international',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-authors","listing-event","listing-event_fr","listing-place","listing-place_fr","listing-when","listing-when_fr","listing-day","listing-message","listing-message_fr","listing-status","listing-status_fr","listing-session","listing-session_fr","listing-link","listing-link_text","listing-french","listing-international"],
+      searchColumns: ["listing-title","listing-authors","listing-kind","listing-year","listing-venue","listing-summary","listing-doi","listing-note","listing-note_fr","listing-fulltext","listing-code","listing-title_fr","listing-venue_fr","listing-link","listing-link_text","listing-link_text_fr","listing-event","listing-event_fr","listing-place","listing-place_fr","listing-when","listing-when_fr","listing-day","listing-selected","listing-french","listing-international"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-list-talks'] = new List('listing-list-talks', options);
+    window['quarto-listings']['listing-list-outputs'] = new List('listing-list-outputs', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -116,9 +116,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-title_fr','listing-text','listing-text_fr','listing-hours','listing-year',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-title_fr','listing-text','listing-text_fr','listing-details','listing-details_fr','listing-hours','listing-year','listing-soon','listing-link','listing-link_text','listing-link_text_fr',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-title_fr","listing-text","listing-text_fr","listing-hours","listing-year"],
+      searchColumns: ["listing-title","listing-title_fr","listing-text","listing-text_fr","listing-details","listing-details_fr","listing-hours","listing-year","listing-soon","listing-link","listing-link_text","listing-link_text_fr"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -160,9 +160,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-title_fr','listing-when','listing-thesis','listing-text','listing-text_fr',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-title_fr','listing-when','listing-thesis','listing-text','listing-text_fr','listing-orgs',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-title_fr","listing-when","listing-thesis","listing-text","listing-text_fr"],
+      searchColumns: ["listing-title","listing-title_fr","listing-when","listing-thesis","listing-text","listing-text_fr","listing-orgs"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -222,12 +222,12 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text"><span class="in-en">Background</span><span class="in-fr">Parcours</span></span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./#publications"> 
-<span class="menu-text">Publications</span></a>
+    <a class="nav-link" href="./#news"> 
+<span class="menu-text"><span class="in-en">News</span><span class="in-fr">Actualités</span></span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./#talks"> 
-<span class="menu-text"><span class="in-en">Talks</span><span class="in-fr">Communications</span></span></a>
+    <a class="nav-link" href="./#publications"> 
+<span class="menu-text"><span class="in-en">Publications &amp; Talks</span><span class="in-fr">Publications</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./#teaching"> 
@@ -272,7 +272,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="hero">
 <section id="abel-masson" class="level1 hero-name">
 <h1>Abel Masson</h1>
-<p>Doctorat, statistique en écologie, Institut Agro<br>
+<p>Docteur, statistique en écologie, Institut Agro<br>
 Ingénieur agronome, AgroParisTech</p>
 </section>
 <div class="hero-contact">
@@ -301,17 +301,20 @@ Ingénieur agronome, AgroParisTech</p>
 <section class="year"><h3>2023–26</h3><div>
 <article class="item"><h4>IGEPP, INRAE, doctorat, statistique en écologie</h4>
 <p class="thesis">Thèse&nbsp;: <em lang="fr">Comprendre et prédire la régulation naturelle des ravageurs de culture par les prédateurs généralistes à partir de données multi-échelles, de la molécule au paysage</em></p>
-<p class="quiet">Sous la direction de Manuel Plantegenest, avec Yann Tricault et Sylvain Poggi.</p></article>
+<p class="quiet">Sous la direction de Manuel Plantegenest, avec Yann Tricault et Sylvain Poggi.</p>
+<ul class="orgs"><li><a href="https://igepp.hub.inrae.fr/">IGEPP</a></li><li><a href="https://www.inrae.fr">INRAE</a></li><li><a href="https://www.institut-agro-rennes-angers.fr/">L’Institut Agro Rennes-Angers</a></li></ul></article>
 </div></section>
 
 <section class="year"><h3>2021–22</h3><div>
 <article class="item"><h4>DEPE, INRAE</h4>
-<p class="quiet">Expertise scientifique collective RegulNat&nbsp;: synthèses sur l’agroforesterie et sur les modèles mécanistes de la régulation naturelle des bioagresseurs.</p></article>
+<p class="quiet">Expertise scientifique collective RegulNat&nbsp;: synthèses sur l’agroforesterie et sur les modèles mécanistes de la régulation naturelle des bioagresseurs.</p>
+<ul class="orgs"><li><a href="https://depe.hub.inrae.fr/">DEPE</a></li><li><a href="https://www.inrae.fr/actualites/augmenter-diversite-vegetale-espaces-agricoles-proteger-cultures">ESCo RegulNat</a></li></ul></article>
 </div></section>
 
 <section class="year"><h3>2016–20</h3><div>
 <article class="item"><h4>AgroParisTech, diplôme d’ingénieur agronome, spécialité science des données</h4>
-<p class="quiet">Stage de M1 sur les microfissures de la nectarine (INRA Avignon), stages de césure au pôle agricole de l’ambassade de France à Berlin et sur la qualité du raisin et le risque de Botrytis (CybeleTech), stage de M2 sur l’architecture des arbres par apprentissage profond (Cirad).</p></article>
+<p class="quiet">J’y ai suivi une formation d’agronome, avec une dernière année consacrée à l’intelligence artificielle et à la science des données. Mon premier stage de recherche, en M1 à l’INRA d’Avignon, portait déjà sur un modèle&nbsp;: celui des microfissures qui apparaissent à la surface des nectarines. J’ai ensuite pris une année de césure, partagée entre le pôle agricole de l’ambassade de France à Berlin et CybeleTech, où j’ai conçu un outil de suivi de la maturation du raisin et du risque de Botrytis. En M2, au Cirad de Montpellier, j’ai utilisé l’apprentissage profond pour calibrer un modèle de croissance et d’architecture des arbres, un travail publié dans <em><a href="https://doi.org/10.1093/insilicoplants/diab036">in silico Plants</a></em>.</p>
+<ul class="orgs"><li><a href="https://www.agroparistech.fr/">AgroParisTech</a></li><li><a href="https://psh.paca.hub.inrae.fr/">INRAE PSH</a></li><li><a href="https://www.cybeletech.com/">CybeleTech</a></li><li><a href="https://amap.cirad.fr/">Cirad AMAP</a></li></ul></article>
 </div></section>
 
 <div class="listing-no-matching d-none">Aucun article correspondant</div>
@@ -320,130 +323,145 @@ Ingénieur agronome, AgroParisTech</p>
 [Télécharger mon CV complet (PDF)](files/Abel-Masson-CV.pdf){.button}
 -->
 </section>
-<section id="publications" class="level2 band band-soft">
-<h2 class="band band-soft" data-anchor-id="publications">Publications</h2>
-<div id="listing-list-publications" class="quarto-listing quarto-listing-container-custom">
+<section id="news" class="level2 band band-soft">
+<h2 class="band band-soft" data-anchor-id="news">Actualités</h2>
+<div id="listing-list-news" class="quarto-listing quarto-listing-container-custom">
+
+<div class="news">
+<div class="news-nav"><button type="button" class="prev" aria-label="Actualités plus récentes" hidden=""><svg viewbox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 12H5M12 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><button type="button" class="next"><span>Plus anciennes</span><svg viewbox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div>
+<div class="news-track" tabindex="0" role="region" aria-label="Actualités">
+
+<article>
+<p class="date"><strong>20–24 septembre 2027</strong> <span class="soon">à venir</span></p>
+<h3>Rendez-vous à Saragosse&nbsp;!</h3>
+
+<div class="logo"><img src="images/news/aeet-sfe2-eef.png" alt="AEET, SFE² et EEF"></div>
+
+<p>Je serai à la conférence AEET–SFE²–EEF. Au plaisir de vous y voir&nbsp;!</p>
+<ul><li>Résumé soumis&nbsp;: Beyond environmental gradients: crop-specific assembly rules in carabid beetle communities</li><li>Session TsF-2, modèles de distributions conjointes des espèces</li></ul>
+
+</article>
+
+<article>
+<p class="date"><strong>26 novembre 2026</strong></p>
+<h3>J’ai soutenu ma thèse&nbsp;!</h3>
+
+<div class="photos"><img src="images/news/defence-1.jpg" alt="Prise de parole dans l’amphi, devant le tableau noir"><img src="images/news/defence-2.jpg" alt="Après la soutenance&nbsp;: une aquarelle encadrée, entre proches et fromages"><img src="images/news/defence-3.jpg" alt="Discussion autour d’une table après la soutenance"></div>
+
+<p>Un grand merci au jury&nbsp;: Emily Poppenborg Martin et Vincent Calcagno (rapporteurs), Claire Lavigne et Etienne Rivot (examinateurs), Manuel Plantegenest (directeur de thèse), Yann Tricault et Sylvain Poggi (co-encadrants).</p>
+
+<p class="more"><a href="https://igepp.hub.inrae.fr/actualites/soutenance-de-these-de-abel-masson-umr-igepp">Résumé</a><span class="pending">Manuscrit (PDF)&nbsp;: à venir</span><span class="pending">Vidéo de la soutenance (MP4)&nbsp;: à venir</span></p>
+</article>
+
+<article>
+<p class="date"><strong>Juin 2026</strong></p>
+<h3>Nouveau preprint</h3>
+<p class="paper">Joint species distributions reveal crop type and field-specific assembly rules and idiosyncrasies in carabid beetle occurrences and abundances. <em>EcoEvoRxiv</em></p>
+
+<figure class="figure"><img src="images/news/nebria.png" alt="Dessin au crayon d’un amas de carabes" class="figure-img"><figcaption>Un agglomérat de <em>Nebria</em>, par Eugène Masson</figcaption></figure>
+
+<p class="more"><a href="https://doi.org/10.32942/X27T1F">Lire le preprint</a></p>
+</article>
+
+<article>
+<p class="date"><strong>Août 2025</strong></p>
+<h3>Nouvel article</h3>
+<p class="paper">Unveiling the Hidden Feast: A Model to Translate Molecular Detection Into Predation Rate—Application Example on Biological Control by Generalist Predators in Agricultural Fields. <em>Molecular Ecology Resources</em></p>
+
+<figure class="figure"><img src="images/carabid.png" alt="Dessin au crayon d’un carabe mangeant une limace" class="figure-img"><figcaption>Un carabe mangeant une limace, par Eugène Masson</figcaption></figure>
+
+<p class="more"><a href="https://doi.org/10.1111/1755-0998.70033">Lire l’article</a></p>
+</article>
+
+</div></div>
+<div class="listing-no-matching d-none">Aucun article correspondant</div>
+</div>
+</section>
+<section id="publications" class="level2 band">
+<h2 class="band" data-anchor-id="publications">Publications &amp; Communications</h2>
+<p>Ceci est une sélection. <a href="full-list-fr.pdf">Liste complète des publications et communications (PDF)</a></p>
+<div id="listing-list-outputs" class="quarto-listing quarto-listing-container-custom">
 
 <section class="year"><h3>2026</h3><div>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.32942/X27T1F">Joint species distributions reveal crop type and field-specific assembly rules and idiosyncrasies in carabid beetle occurrences and abundances</a></h4>
-<p class="quiet"><strong>Masson A.</strong>, Tricault Y., Poggi S. et al. <em>Prépublication, EcoEvoRxiv</em><a href="https://doi.org/10.32942/X27T1F">DOI</a></p></div>
+<article class="item output">
+<h4><span class="kind">Preprint</span><a href="https://doi.org/10.32942/X27T1F" lang="en">Joint species distributions reveal crop type and field-specific assembly rules and idiosyncrasies in carabid beetle occurrences and abundances</a></h4>
+<p class="quiet"><strong>Masson A.</strong>, Tricault Y., Poggi S. et al. <em>EcoEvoRxiv</em> <a href="https://doi.org/10.32942/X27T1F">DOI</a></p>
 </article>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.1111/eea.70107">Quantifying Species- and Community-Level Predation by Carabids on Pests and Beneficials in Wheat and Beet Fields</a></h4>
-<p class="quiet">Rosec M., Tricault Y., Poggi S., … <strong>Masson A.</strong> <em>Entomologia Experimentalis et Applicata, 174(8), 812–821</em>. Dernier auteur<a href="https://doi.org/10.1111/eea.70107">DOI</a></p></div>
+<article class="item output">
+<h4><span class="kind">Article</span><a href="https://doi.org/10.1111/eea.70107" lang="en">Quantifying Species- and Community-Level Predation by Carabids on Pests and Beneficials in Wheat and Beet Fields</a></h4>
+<p class="quiet">Rosec M., Tricault Y., Poggi S., … <strong>Masson A.</strong> <em>Entomologia Experimentalis et Applicata, 174(8), 812–821</em>. Dernier auteur <a href="https://doi.org/10.1111/eea.70107">DOI</a></p>
 </article>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.1111/eea.70099">Comparing Methods for Measuring Predation: Toward a Quantitative–Informative Indicator of Natural Pest Control</a></h4>
-<p class="quiet">Tricault Y., <strong>Masson A.</strong>, Poggi S., Canard E., Plantegenest M. <em>Entomologia Experimentalis et Applicata, 174(8), 801–811</em>. Co-premier auteur<a href="https://doi.org/10.1111/eea.70099">DOI</a></p></div>
+<article class="item output">
+<h4><span class="kind">Article</span><a href="https://doi.org/10.1111/eea.70099" lang="en">Comparing Methods for Measuring Predation: Toward a Quantitative–Informative Indicator of Natural Pest Control</a></h4>
+<p class="quiet">Tricault Y., <strong>Masson A.</strong>, Poggi S., Canard E., Plantegenest M. <em>Entomologia Experimentalis et Applicata, 174(8), 801–811</em>. Co-premier auteur <a href="https://doi.org/10.1111/eea.70099">DOI</a></p>
 </article>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.1094/PHYTO-09-25-0300-R">A Modeling Approach to Separate Within-Leaf Pathogen Growth from Whole-Plant Pathogen Dispersal – A Case Study on Pea Fungal Diseases</a></h4>
-<p class="quiet">Affichard M., <strong>Masson A.</strong>, Andrivon D. et al. <em>Phytopathology, 116(7), 1086–1095</em>. Co-premier auteur<a href="https://doi.org/10.1094/PHYTO-09-25-0300-R">DOI</a></p></div>
+<article class="item output">
+<h4><span class="kind">Article</span><a href="https://doi.org/10.1094/PHYTO-09-25-0300-R" lang="en">A Modeling Approach to Separate Within-Leaf Pathogen Growth from Whole-Plant Pathogen Dispersal – A Case Study on Pea Fungal Diseases</a></h4>
+<p class="quiet">Affichard M., <strong>Masson A.</strong>, Andrivon D. et al. <em>Phytopathology, 116(7), 1086–1095</em>. Co-premier auteur <a href="https://doi.org/10.1094/PHYTO-09-25-0300-R">DOI</a></p>
 </article>
 </div></section>
 <section class="year"><h3>2025</h3><div>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.1111/1755-0998.70033">Unveiling the Hidden Feast: A Model to Translate Molecular Detection Into Predation Rate—Application Example on Biological Control by Generalist Predators in Agricultural Fields</a></h4>
-<p class="quiet"><strong>Masson A.</strong>, Rastello K., Sacco-Martret de Préville A. et al. <em>Molecular Ecology Resources, 25(8), e70033</em><a href="https://doi.org/10.1111/1755-0998.70033">DOI</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12550487/">Texte intégral</a><a href="https://github.com/AbelMasson/Hierahical-Bayesian-Model-of-Predation">Code</a></p></div>
+<article class="item output">
+<h4><span class="kind">Article</span><a href="https://doi.org/10.1111/1755-0998.70033" lang="en">Unveiling the Hidden Feast: A Model to Translate Molecular Detection Into Predation Rate—Application Example on Biological Control by Generalist Predators in Agricultural Fields</a></h4>
+<p class="quiet"><strong>Masson A.</strong>, Rastello K., Sacco-Martret de Préville A. et al. <em>Molecular Ecology Resources, 25(8), e70033</em> <a href="https://doi.org/10.1111/1755-0998.70033">DOI</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12550487/">Texte intégral</a> <a href="https://github.com/AbelMasson/Hierahical-Bayesian-Model-of-Predation">Code</a></p>
 </article>
+
+<article class="item output talk"><h4><span class="kind">Oral</span><span lang="en">Assessing the Determinants of the Distribution of Carabid Communities in Agricultural Landscapes Using Joint Species Distribution Models</span></h4>
+<p class="quiet"><strong>Masson A.</strong> et al. <em>8th International Entomophagous Insects Conference (IEIC8)</em>, Tours, juin&nbsp;2025 <a href="https://ieic2025.sciencesconf.org/data/pages/IEIC_Program_full_3.pdf">Programme</a></p></article>
+
+<article class="item output talk"><h4><span class="kind">Oral</span><span lang="en">A comparison of natural pest control measurement methods: which indicators do we need to quantify predation?</span></h4>
+<p class="quiet">Tricault Y., <strong>Masson A.</strong>, Poggi S., Canard E., Plantegenest M. <em>8th International Entomophagous Insects Conference (IEIC8)</em>, Tours, juin&nbsp;2025 <a href="https://ieic2025.sciencesconf.org/data/pages/IEIC_Program_full_3.pdf">Programme</a></p></article>
+</div></section>
+<section class="year"><h3>2024</h3><div>
+
+<article class="item output talk"><h4><span class="kind">Oral</span><span lang="en">How many prey does a predator eat in a day?</span></h4>
+<p class="quiet"><strong>Masson A.</strong> et al. <em>27th International Congress of Entomology (ICE2024)</em>, Kyoto, Japon, août&nbsp;2024</p></article>
 </div></section>
 <section class="year"><h3>2023</h3><div>
 
-<article class="item">
-
-<div><h4 lang="fr"><a href="https://doi.org/10.17180/q7wm-q442">Revue comparative des modèles mécanistes pour l’évaluation des effets de la diversité végétale sur la régulation naturelle des bioagresseurs</a></h4>
-<p class="quiet"><strong>Masson A.</strong>, Vialatte A., Tibi A. et al. <em>Chapitre 4 du rapport de l’expertise scientifique collective RegulNat, INRAE</em><a href="https://doi.org/10.17180/q7wm-q442">DOI</a><a href="https://doi.org/10.17180/awsn-rf06">Synthèse de l’expertise</a></p></div>
+<article class="item output">
+<h4><span class="kind">Chapitre</span><a href="https://doi.org/10.17180/q7wm-q442" lang="fr">Revue comparative des modèles mécanistes pour l’évaluation des effets de la diversité végétale sur la régulation naturelle des bioagresseurs</a></h4>
+<p class="quiet"><strong>Masson A.</strong>, Vialatte A., Tibi A. et al. <em>Chapitre 4 du rapport de l’expertise scientifique collective RegulNat, INRAE</em> <a href="https://doi.org/10.17180/q7wm-q442">DOI</a> <a href="https://doi.org/10.17180/awsn-rf06">Synthèse de l’expertise</a></p>
 </article>
 </div></section>
 <section class="year"><h3>2022</h3><div>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.1093/insilicoplants/diab036">Modelling the functional dependency between root and shoot compartments to predict the impact of the environment on the architecture of the whole plant: methodology for model fitting on simulated data using Deep Learning techniques</a></h4>
-<p class="quiet"><strong>Masson A.</strong>, Caraglio Y., Nicolini E., Borianne P., Barczi J.-F. <em>in silico Plants, 4(1), diab036</em><a href="https://doi.org/10.1093/insilicoplants/diab036">DOI</a><a href="https://hal.inrae.fr/hal-03456803v1">Texte intégral</a><a href="https://github.com/AbelMasson/VoxNet-Neural-Network-to-fit-RoCoCau-TOY-FSPM">Code</a></p></div>
+<article class="item output">
+<h4><span class="kind">Article</span><a href="https://doi.org/10.1093/insilicoplants/diab036" lang="en">Modelling the functional dependency between root and shoot compartments to predict the impact of the environment on the architecture of the whole plant: methodology for model fitting on simulated data using Deep Learning techniques</a></h4>
+<p class="quiet"><strong>Masson A.</strong>, Caraglio Y., Nicolini E., Borianne P., Barczi J.-F. <em>in silico Plants, 4(1), diab036</em> <a href="https://doi.org/10.1093/insilicoplants/diab036">DOI</a> <a href="https://hal.inrae.fr/hal-03456803v1">Texte intégral</a> <a href="https://github.com/AbelMasson/VoxNet-Neural-Network-to-fit-RoCoCau-TOY-FSPM">Code</a></p>
 </article>
 </div></section>
 <section class="year"><h3>2021</h3><div>
 
-<article class="item">
-
-<div><h4 lang="en"><a href="https://doi.org/10.1016/bs.aecr.2021.10.004">Promoting crop pest control by plant diversification in agricultural landscapes: A conceptual framework for analysing feedback loops between agro-ecological and socio-economic effects</a></h4>
-<p class="quiet">Vialatte A., Tibi A., Alignier A., … <strong>Masson A.</strong> et al. <em>Advances in Ecological Research, 65, 133–165</em><a href="https://doi.org/10.1016/bs.aecr.2021.10.004">DOI</a></p></div>
+<article class="item output">
+<h4><span class="kind">Article</span><a href="https://doi.org/10.1016/bs.aecr.2021.10.004" lang="en">Promoting crop pest control by plant diversification in agricultural landscapes: A conceptual framework for analysing feedback loops between agro-ecological and socio-economic effects</a></h4>
+<p class="quiet">Vialatte A., Tibi A., Alignier A., … <strong>Masson A.</strong> et al. <em>Advances in Ecological Research, 65, 133–165</em> <a href="https://doi.org/10.1016/bs.aecr.2021.10.004">DOI</a></p>
 </article>
 
 </div></section>
-<div class="listing-no-matching d-none">Aucun article correspondant</div>
-</div>
-</section>
-<section id="talks" class="level2 band">
-<h2 class="band" data-anchor-id="talks">Communications</h2>
-<div id="listing-list-talks" class="quarto-listing quarto-listing-container-custom">
-
-<section class="talks"><h3>À venir</h3>
-<div class="list">
-
-<article class="item"><p class="message">Je serai à la conférence AEET–SFE²–EEF à Saragosse, du <strong>20 au 24 septembre 2027</strong>. Au plaisir de vous y voir&nbsp;!</p>
-<p>Résumé soumis&nbsp;: <span lang="en">Beyond environmental gradients: crop-specific assembly rules in carabid beetle communities</span></p>
-<p class="quiet">Masson A., Tricault Y., Poggi S. et al. Session TsF-2, modèles de distributions conjointes des espèces</p>
-</article>
-
-</div></section>
-
-<section class="talks"><h3>Passées (sélection)</h3>
-<div class="list">
-
-<article class="item"><h4 lang="en">Intercrop impact on growth and diffusion of anthracnose and ascochyta blight in pea</h4>
-<p class="quiet">Affichard M., <strong>Masson A.</strong>, Le May C. et al. <em>DOCTO’LEG 2026, réseau légumineuses d’INRAE</em>, En ligne, mars&nbsp;2026<a href="https://hal.science/hal-05584169/">HAL</a></p></article>
-
-<article class="item"><h4 lang="fr">Les interactions plantes – pucerons – parasitoïdes sur cultures légumières et plantes de service</h4>
-<p class="quiet">Le Ralec A., Buchard C., <strong>Masson A.</strong>, Outreman Y. <em>SIVAL</em>, Angers, janvier&nbsp;2026</p></article>
-
-<article class="item"><h4 lang="en">Assessing the Determinants of the Distribution of Carabid Communities in Agricultural Landscapes Using Joint Species Distribution Models</h4>
-<p class="quiet"><strong>Masson A.</strong> et al. <em>8th International Entomophagous Insects Conference (IEIC8)</em>, Tours, juin&nbsp;2025<a href="https://ieic2025.sciencesconf.org/data/pages/IEIC_Program_full_3.pdf">Programme</a></p></article>
-
-<article class="item"><h4 lang="en">A comparison of natural pest control measurement methods: which indicators do we need to quantify predation?</h4>
-<p class="quiet">Tricault Y., <strong>Masson A.</strong>, Poggi S., Canard E., Plantegenest M. <em>8th International Entomophagous Insects Conference (IEIC8)</em>, Tours, juin&nbsp;2025<a href="https://ieic2025.sciencesconf.org/data/pages/IEIC_Program_full_3.pdf">Programme</a></p></article>
-
-<article class="item"><h4 lang="en">How many prey does a predator eat in a day?</h4>
-<p class="quiet"><strong>Masson A.</strong> et al. <em>27th International Congress of Entomology (ICE2024)</em>, Kyoto, Japon, août&nbsp;2024</p></article>
-
-<article class="item"><h4 lang="en">A method to translate molecular evidence of prey consumption into quantitative estimation of predation intensity</h4>
-<p class="quiet"><strong>Masson A.</strong> <em>Journées scientifiques de l’École doctorale EGAAL</em>, Paimpont, mai&nbsp;2024</p></article>
-
-<article class="item"><h4 lang="fr">Les petits carabes au champ mangent aussi bien que les grands</h4>
-<p class="quiet"><strong>Masson A.</strong> <em>Le Petit Pois Déridé</em>, Poitiers, juillet&nbsp;2023</p></article>
-
-</div></section>
-
 <div class="listing-no-matching d-none">Aucun article correspondant</div>
 </div>
 </section>
 <section id="teaching" class="level2 band band-soft">
 <h2 class="band band-soft" data-anchor-id="teaching">Enseignement</h2>
-<p>Environ 130 heures d’enseignement pendant ma thèse, surtout en statistique, en modélisation et en écologie.</p>
+<p>J’ai donné environ 130 heures de cours, à des étudiants allant de la L3 au M2, et j’ai beaucoup aimé ça. Il y était surtout question de statistique, de modélisation et d’écologie.</p>
 <div id="listing-list-teaching" class="quarto-listing quarto-listing-container-custom">
 <div class="list">
 
-<article class="item"><h4>Modèles linéaires et linéaires généralisés</h4><p class="quiet">Master 2 MODE, EFCE et CAH, Université de Rennes et ENS Rennes (en anglais)&nbsp;; Master 2 PAMeq, Institut Agro Rennes-Angers, 33&nbsp;h</p></article>
+<article class="item"><h4>Modèles linéaires et linéaires généralisés</h4><p class="quiet">Master 2 MODE, EFCE et CAH, Université de Rennes et ENS Rennes (en anglais)&nbsp;; Master 2 PAMeq, Institut Agro Rennes-Angers, 33&nbsp;h</p><p class="details">Cours et TD sur les modèles linéaires, linéaires généralisés et mixtes.</p></article>
 
-<article class="item"><h4>Diagnostic écologique&nbsp;: introduction et statistiques</h4><p class="quiet">Master 2 PAMeq, Institut Agro Rennes-Angers, 45&nbsp;h</p></article>
+<article class="item"><h4>Diagnostic écologique&nbsp;: introduction et statistiques</h4><p class="quiet">Master 2 PAMeq, Institut Agro Rennes-Angers, 45&nbsp;h</p><p class="details">Les étudiants réalisent un vrai diagnostic écologique, par exemple celui d’un projet de forêt comestible près de Dinan. J’y ai enseigné les statistiques utiles&nbsp;: classification, ordination, ordination sous contrainte et modèles de distribution d’espèces. <span class="pending">Support de cours à venir.</span></p></article>
 
-<article class="item"><h4>Pucerons et recherche&nbsp;: modéliser des populations d’insectes en Python (TD)</h4><p class="quiet">Master 2, Institut Agro Rennes-Angers, Angers, 3&nbsp;h</p></article>
+<article class="item"><h4>Pucerons et recherche&nbsp;: modéliser des populations d’insectes en Python</h4><p class="quiet">Master 2, Institut Agro Rennes-Angers, Angers, 3&nbsp;h</p><p class="details">Un TD que j’ai conçu&nbsp;: simuler des insectes qui tombent dans des pièges Barber, puis remonter à leur nombre dans le champ. <a href="https://github.com/AbelMasson/Mechanistico-Statistical-Inference">Ouvrir le TD</a></p></article>
 
-<article class="item"><h4>La modélisation, un outil pour observer le vivant</h4><p class="quiet">Master 1, démarche scientifique, Institut Agro Rennes-Angers, 25&nbsp;h</p></article>
+<article class="item"><h4>La modélisation, un outil pour observer le vivant</h4><p class="quiet">Master 1, démarche scientifique, Institut Agro Rennes-Angers, 25&nbsp;h</p><p class="details">J’ai encadré un groupe d’étudiants qui a développé un modèle mécaniste de réaction-diffusion, et participé au jury de soutenance.</p></article>
 
-<article class="item"><h4>Les produits phytosanitaires ont-ils tué les insectes&nbsp;?</h4><p class="quiet">Licence 3 AGIT, Institut Agro Rennes-Angers, 25&nbsp;h</p></article>
+<article class="item"><h4>Les produits phytosanitaires ont-ils tué les insectes&nbsp;?</h4><p class="quiet">Licence 3 AGIT, Institut Agro Rennes-Angers, 25&nbsp;h</p><p class="details">Un projet de groupe sur une question qui fait débat&nbsp;: j’ai encadré des étudiants qui ont rédigé une synthèse et préparé un jeu de rôle.</p></article>
 
 </div>
 <div class="listing-no-matching d-none">Aucun article correspondant</div>
@@ -451,12 +469,13 @@ Ingénieur agronome, AgroParisTech</p>
 </section>
 <section id="supervision" class="level2 band">
 <h2 class="band" data-anchor-id="supervision">Encadrement</h2>
+<p>Pendant ma thèse, j’ai eu le plaisir d’encadrer plusieurs stagiaires, tous de niveau Master, principalement sur des questions de modélisation.</p>
 <div id="listing-list-supervision" class="quarto-listing quarto-listing-container-custom">
 <div class="list">
 
 <article class="item"><h4>Maëlle Hebras</h4><p class="quiet">Adaptation d’un modèle de distributions conjointes des espèces à la co-détection de proies chez des prédateurs généralistes, M1, 3 mois, 2026</p></article>
 
-<article class="item"><h4>Marion Rosec</h4><p class="quiet">Modélisation bayésienne hiérarchique du taux de prédation des carabes&nbsp;: une méthode pour estimer le biocontrôle en culture de betterave, M1, 3 mois, 2025<a href="https://doi.org/10.1111/eea.70107">Lire l’article qui en est issu</a></p></article>
+<article class="item"><h4>Marion Rosec</h4><p class="quiet">Modélisation bayésienne hiérarchique du taux de prédation des carabes&nbsp;: une méthode pour estimer le biocontrôle en culture de betterave, M1, 3 mois, 2025 <a href="https://doi.org/10.1111/eea.70107">Lire l’article qui en est issu</a></p></article>
 
 <article class="item"><h4>Lyssandre Marchand</h4><p class="quiet">Identifier les déterminants de la structure des communautés de carabes prédateurs à l’aide d’un modèle de distributions conjointes des espèces, M1, 3 mois, 2025</p></article>
 
@@ -472,7 +491,7 @@ Ingénieur agronome, AgroParisTech</p>
 <div id="listing-list-projects" class="quarto-listing quarto-listing-container-custom">
 <div class="projects">
 
-<article><h4><a href="https://github.com/AbelMasson/Mechanistico-Statistical-Inference">Combien y a-t-il d’insectes dans ce champ&nbsp;?</a></h4><p>Un TD corrigé qui simule un à un des insectes tombant dans des pièges Barber, puis remonte à leur densité avec un modèle bayésien mécaniste.</p><p class="quiet">Python</p></article>
+<article><h4><a href="https://doi.org/10.1094/PHYTO-09-25-0300-R">Une épidémie qui grimpe</a></h4><p>À quelle vitesse l’ascochytose monte-t-elle le long d’un pied de pois, feuille après feuille&nbsp;? Un modèle de réaction-diffusion de Fisher-KPP calé sur des données de terrain, avec une application interactive.</p><p class="quiet">Article dans <em>Phytopathology</em>. Code R Shiny disponible sur demande</p></article>
 
 <article><h4><a href="https://github.com/AbelMasson/Judgement-Sampling">L’échantillonnage pour décider</a></h4><p>Combien de fraisiers faut-il inspecter, au minimum, pour décider si une serre est infestée&nbsp;? Une méthode d’échantillonnage séquentiel, avec une application interactive.</p><p class="quiet">R Shiny</p></article>
 
@@ -500,10 +519,10 @@ END PHOTOS -->
 :::
 END CONCERTS -->
 <div class="foot">
-<p><img src="images/carabid.png" class="carabid img-fluid" alt="Dessin au crayon d’un carabe penché sur sa proie"></p>
+<p><img src="images/carabid.png" class="carabid img-fluid" alt="Dessin au crayon d’un carabe mangeant une limace"></p>
 <p><span class="says">Vous avez atteint le bas de cette page</span></p>
 <p><a class="to-top" href="#top"><svg viewbox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>Haut de page</a></p>
-<p><em>Aquarelle et dessin d’Eugène Masson</em><br>
+<p><em>Aquarelle et dessins d’Eugène Masson</em><br>
 <em>Police : Averia Serif Libre, de Dan Sayers</em></p>
 </div>
 
@@ -643,6 +662,19 @@ document.querySelector('.to-top')?.addEventListener('click', e => { e.preventDef
   img.complete && img.naturalWidth ? begin() : img.addEventListener('load', begin, { once: true });
   addEventListener('resize', () => { if (top.classList.contains('ready')) measure(); });
 })();
+</script>
+<script>
+// News: two items at a time, older ones on the right. The arrows scroll the track; swiping and the arrow keys work too.
+document.querySelectorAll('.news').forEach(news => {
+  const track = news.querySelector('.news-track'), prev = news.querySelector('.prev'), next = news.querySelector('.next');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const go = way => { const card = track.firstElementChild, gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    track.scrollBy({ left: way * Math.max(1, Math.round(track.clientWidth / (card.offsetWidth + gap))) * (card.offsetWidth + gap), behavior: calm.matches ? 'auto' : 'smooth' }); };
+  const update = () => { const end = track.scrollWidth - track.clientWidth - 4;
+    prev.hidden = track.scrollLeft < 4; next.disabled = track.scrollLeft >= end; news.querySelector('.news-nav').hidden = end <= 0; };
+  prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+  track.addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
+});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
